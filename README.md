@@ -32,6 +32,7 @@
 
 Моя цель — объединить многолетний бизнес-опыт с инженерными компетенциями и создавать AI-продукты, приносящие измеримую пользу бизнесу.
 
-📫 [Telegram](https://t.me/dmitriymochalov)
+[Telegram](https://t.me/dmitriymochalov)
+[EMAILL] (mochalovdkz@gmail.com)
 
 *Business experience. Engineering mindset. AI-driven development.*
